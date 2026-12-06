@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="Cavesol Innovtech — advanced sensing and embedded intelligence." name="description"/>
+        <title>
+            Store | Cavesol Innovtech
+        </title>
+        <link href="style.css" rel="stylesheet"/>
+        <script defer="" src="site.js">
+        </script>
+
+        <style>
+            .store-hero { background: linear-gradient(120deg,#07182d,#0b3b91); color:white; padding:76px 0; }
+            .store-hero h1 { font-size:clamp(36px,6vw,72px); line-height:1.1; margin:16px 0; }
+            .store-hero p { max-width:650px; }
+            .store-nav { display:flex; gap:22px; flex-wrap:wrap; padding:18px 0; align-items:center; }
+            .store-nav a { font-weight:700; font-size:14px; }
+            .store-tools { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0; }
+            .store-tools input,.store-tools select { padding:12px; border:1px solid #cbd5e1; border-radius:8px; font:inherit; }
+            .store-tools input { flex:1; min-width:180px; }
+            .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:22px; }
+            .product { border:1px solid #dce5ef; border-radius:14px; overflow:hidden; padding:18px; display:flex; flex-direction:column; }
+            .product svg { width:100%; height:170px; background:#edf4fa; border-radius:10px; }
+            .product h3 { margin:12px 0 0; line-height:1.3; }
+            .product p { color:#52647a; font-size:14px; flex:1; }
+            .product small { color:#007d86; font-weight:700; }
+            .price { font-size:24px; font-weight:800; margin:8px 0; }
+            .store-button { background:#0b3b91; color:white; border:0; border-radius:7px; padding:12px 18px; font-weight:700; cursor:pointer; display:inline-block; }
+            .store-button:hover { background:#007d86; color:white; }
+            .cart-panel { border:1px solid #dce5ef; border-radius:14px; padding:24px; margin-top:35px; }
+            .cart-line { display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid #dce5ef; }
+            .cart-line span:first-child { flex:1; min-width:150px; }
+            .cart-line button { padding:4px 12px; }
+            .store-faq details { padding:16px 0; border-bottom:1px solid #dce5ef; }
+            .store-faq summary { font-weight:700; }
+            .sample-note { color:#52647a; font-size:13px; }
+        </style>
+    </head>
+    <body>
+        <a class="skip" href="#main">
+            Skip to content
+        </a>
+        <header>
+            <div class="nav wrap">
+                <a href="index.html">
+                    <img alt="Cavesol Innovtech home" class="logo" src="img/logo_ci.png"/>
+                </a>
+                <button aria-controls="nav" aria-expanded="false" class="toggle">
+                    ☰ Menu
+                </button>
+                <nav id="nav">
+                    <a href="about.html">
+                        About Us
+                    </a>
+                    <details class="drop">
+                        <summary>
+                            Services
+                        </summary>
+                        <div class="menu">
+                            <small>
+                                WHAT WE OFFER
+                            </small>
+                            <a href="services.html#optical-sensing">
+                                Optical sensing
+                            </a>
+                            <a href="services.html#embedded-systems">
+                                Embedded systems
+                            </a>
+                            <a href="services.html#biomedical-ai-sensing">
+                                Biomedical &amp; AI sensing
+                            </a>
+                            <a href="services.html#robotics-integration">
+                                Robotics integration
+                            </a>
+                            <small>
+                                APPLICATIONS
+                            </small>
+                            <a href="applications.html#industrial-automation">
+                                Industrial automation
+                            </a>
+                            <a href="applications.html#scientific-instrumentation">
+                                Scientific instrumentation
+                            </a>
+                            <a href="applications.html#healthcare">
+                                Healthcare
+                            </a>
+                            <a href="applications.html#robotics">
+                                Robotics
+                            </a>
+                            <a href="applications.html#research-development">
+                                Research &amp; development
+                            </a>
+                            <a href="applications.html#product-engineering">
+                                Product engineering
+                            </a>
+                        </div>
+                    </details>
+                    <a href="portfolio.html">
+                        Portfolio
+                    </a>
+                    <details class="drop">
+                        <summary>
+                            Resources
+                        </summary>
+                        <div class="menu">
+                            <a href="blogs.html">
+                                Blogs
+                            </a>
+                            <a href="pricing.html">
+                                Pricing
+                            </a>
+                            <a href="faqs.html">
+                                FAQs
+                            </a>
+                            <a href="newsroom.html">
+                                Newsroom
+                            </a>
+                            <a href="case-studies.html">
+                                Case Studies
+                            </a>
+                        </div>
+                    </details>
+                    <a href="store.html">
+                        Store
+                    </a>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                    <a class="btn" href="contact.html">
+                        Contact us ↗
+                    </a>
+                </nav>
+            </div>
+        </header>
+        <main id="main">
+            <section class="wrap store-nav" aria-label="Store navigation">
+                <a href="#products">Products</a>
+                <a href="#training">Training</a>
+                <a href="#support">Support</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="newsroom.html">Events &amp; news</a>
+                <a href="contact.html">Contact us</a>
+                <a href="#cart">Cart (<span id="count">0</span>)</a>
+            </section>
+            <section class="store-hero">
+                <div class="wrap">
+                    <span class="eyebrow">CAVESOL STORE / SAMPLE CATALOGUE</span>
+                    <h1>Build. Explore.<br>Innovate.</h1>
+                    <p>Discover components and development kits for your next engineering or research project.</p>
+                    <a class="store-button" href="#products">Explore products</a>
+                </div>
+            </section>
+            <section class="section wrap" id="products">
+                <span class="eyebrow">ENGINEERING ESSENTIALS</span>
+                <h2>Featured products</h2>
+                <p class="sample-note">Illustrative products, concept graphics and sample INR prices only. Availability, specifications, taxes and shipping are subject to confirmation.</p>
+                <div class="store-tools">
+                    <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+                    <select id="category" aria-label="Product category">
+                        <option value="">All categories</option>
+                        <option>Optical sensing</option>
+                        <option>Embedded AI</option>
+                        <option>Sensors</option>
+                        <option>Robotics</option>
+                    </select>
+                    <select id="sort" aria-label="Sort products">
+                        <option value="featured">Featured</option>
+                        <option value="low">Price: low to high</option>
+                        <option value="high">Price: high to low</option>
+                    </select>
+                </div>
+                <div class="products" id="catalog"></div>
+                <section class="cart-panel" id="cart">
+                    <h2>Your enquiry cart</h2>
+                    <div id="cart-items" aria-live="polite"></div>
+                    <p><strong>Estimated subtotal: <span id="total">₹0</span></strong></p>
+                    <button class="store-button" id="enquire" disabled>Request quotation by email</button>
+                    <p class="sample-note">Opens your email application. No payment is collected.</p>
+                </section>
+            </section>
+            <section class="section wrap" id="training">
+                <span class="eyebrow">LEARN BY BUILDING</span>
+                <h2>Training &amp; research kits</h2>
+                <p>Enquire about potential workshops, institutional kits and custom engineering requirements.</p>
+                <a class="store-button" href="contact.html">Discuss your requirements</a>
+            </section>
+            <section class="section wrap store-faq" id="support">
+                <h2>Frequently asked questions</h2>
+                <details><summary>Can I order these products now?</summary><p>This is a sample catalogue. Send a quotation request to confirm availability.</p></details>
+                <details><summary>Are taxes and shipping included?</summary><p>Final charges will be confirmed in your quotation.</p></details>
+                <details><summary>Can I request a custom kit?</summary><p>Contact us to discuss your application and requirements.</p></details>
+                <details><summary>How do I contact support?</summary><p><a href="mailto:caveinnov@gmail.com">caveinnov@gmail.com</a> · <a href="tel:+918588820081">+91 85888 20081</a></p></details>
+            </section>
+        </main>
+        <footer>
+            <div class="foot wrap">
+                <div>
+                    <img alt="Cavesol Innovtech" class="logo" src="img/logo_ci.png"/>
+                    <p>
+                        Engineering the future of sensing.
+                    </p>
+                    <p>
+                        IIT Delhi Incubation Center
+                        <br/>
+                        New Delhi, India
+                    </p>
+                </div>
+                <div>
+                    <h3>
+                        Explore
+                    </h3>
+                    <a href="about.html">
+                        About us
+                    </a>
+                    <a href="services.html">
+                        Services
+                    </a>
+                    <a href="portfolio.html">
+                        Portfolio
+                    </a>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                </div>
+                <div>
+                    <h3>
+                        Resources
+                    </h3>
+                    <a href="blogs.html">
+                        Blogs
+                    </a>
+                    <a href="pricing.html">
+                        Pricing
+                    </a>
+                    <a href="faqs.html">
+                        FAQs
+                    </a>
+                    <a href="newsroom.html">
+                        Newsroom
+                    </a>
+                    <a href="case-studies.html">
+                        Case Studies
+                    </a>
+                </div>
+                <div>
+                    <h3>
+                        Connect
+                    </h3>
+                    <a href="mailto:caveinnov@gmail.com">
+                        caveinnov@gmail.com
+                    </a>
+                    <a href="tel:+918588820081">
+                        +91 85888 20081
+                    </a>
+                    <a href="contact.html">
+                        Contact us
+                    </a>
+                </div>
+            </div>
+            <div class="bottom wrap">
+                © 2026 Cavesol Innovtech Pvt. Ltd.
+                <span>
+                    <a href="privacy-policy.html">
+                        Privacy Policy
+                    </a>
+                    ·
+                    <a href="terms-conditions.html">
+                        Terms &amp; Conditions
+                    </a>
+                </span>
+            </div>
+        </footer>
+
+        <script>
+            // Edit sample product names, categories, prices and descriptions here.
+            const products = [
+    [
+        "Optical Sensor Kit",
+        "Optical sensing",
+        2499,
+        "Photodiode-based experimentation kit."
+    ],
+    [
+        "Edge AI Development Kit",
+        "Embedded AI",
+        14999,
+        "Prototype embedded vision and inference applications."
+    ],
+    [
+        "Environmental Monitoring Node",
+        "Sensors",
+        3499,
+        "Explore environmental data acquisition."
+    ],
+    [
+        "Mini Robotics Platform",
+        "Robotics",
+        5999,
+        "Modular platform for robotics experiments."
+    ],
+    [
+        "Time-of-Flight Sensor Module",
+        "Sensors",
+        2999,
+        "Explore short-range depth sensing."
+    ],
+    [
+        "Data Acquisition Board",
+        "Embedded AI",
+        4499,
+        "Interface sensors with research prototypes."
+    ],
+    [
+        "Micro Actuator Kit",
+        "Robotics",
+        1999,
+        "Experiment with compact actuation mechanisms."
+    ],
+    [
+        "Optical Experimentation Module",
+        "Optical sensing",
+        3999,
+        "Explore optical measurement concepts."
+    ]
+];
+            const cart = new Map();
+            const money = n => new Intl.NumberFormat('en-IN', {style:'currency', currency:'INR', maximumFractionDigits:0}).format(n);
+            const $ = id => document.getElementById(id);
+
+            // Original schematic-style placeholder artwork; replace with real product photos when available.
+            function artwork(i) {
+                const accents = ['#00a3ae', '#ff7900', '#0b3b91'];
+                const c = accents[i % accents.length];
+                return `<svg viewBox="0 0 260 170" role="img" aria-label="Illustrative electronics module">
+                    <rect x="45" y="28" width="170" height="114" rx="12" fill="#12394d"/>
+                    <rect x="100" y="55" width="60" height="60" rx="5" fill="${c}"/>
+                    ${Array.from({length:8}, (_,j) => `<path d="M${60+j*20} 38v14 M${60+j*20} 118v14" stroke="#d6b56b" stroke-width="5"/>`).join('')}
+                    <path d="M65 85h35m60 0h35M130 40v15m0 60v15" stroke="#8ad8da" stroke-width="2"/>
+                    <circle cx="65" cy="65" r="7" fill="#fff"/><circle cx="195" cy="105" r="7" fill="#fff"/>
+                    <text x="130" y="90" text-anchor="middle" fill="white" font-size="12">CI-${i+1}</text>
+                </svg>`;
+            }
+
+            function renderProducts() {
+                const query = $('search').value.toLowerCase();
+                const category = $('category').value;
+                const items = products.map((p,i) => ({p,i})).filter(({p}) => (!category || p[1] === category) && p.join(' ').toLowerCase().includes(query));
+                if ($('sort').value === 'low') items.sort((a,b) => a.p[2]-b.p[2]);
+                if ($('sort').value === 'high') items.sort((a,b) => b.p[2]-a.p[2]);
+                $('catalog').innerHTML = items.map(({p,i}) => `<article class="product">
+                    ${artwork(i)}<small>${p[1]} · Sample</small><h3>${p[0]}</h3><p>${p[3]}</p>
+                    <div class="price">${money(p[2])}</div><button class="store-button" data-add="${i}">Add to cart</button>
+                </article>`).join('') || '<p>No matching products.</p>';
+            }
+
+            function renderCart() {
+                let total = 0, count = 0;
+                $('cart-items').innerHTML = [...cart].map(([i,q]) => {
+                    total += products[i][2]*q; count += q;
+                    return `<div class="cart-line"><span>${products[i][0]}</span><button data-minus="${i}" aria-label="Decrease quantity">−</button><span>${q}</span><button data-add="${i}" aria-label="Increase quantity">+</button><strong>${money(products[i][2]*q)}</strong></div>`;
+                }).join('') || '<p>Your cart is empty.</p>';
+                $('count').textContent = count;
+                $('total').textContent = money(total);
+                $('enquire').disabled = !count;
+            }
+
+            document.addEventListener('click', e => {
+                const button = e.target.closest('[data-add], [data-minus]');
+                if (!button) return;
+                const i = Number(button.dataset.add ?? button.dataset.minus);
+                const q = (cart.get(i) || 0) + (button.hasAttribute('data-add') ? 1 : -1);
+                if (q > 0) cart.set(i,q); else cart.delete(i);
+                renderCart();
+            });
+            $('search').addEventListener('input', renderProducts);
+            $('category').addEventListener('change', renderProducts);
+            $('sort').addEventListener('change', renderProducts);
+            $('enquire').addEventListener('click', () => {
+                const lines = [...cart].map(([i,q]) => `${products[i][0]} x ${q} — ${money(products[i][2]*q)}`);
+                const body = ['Please confirm availability and final pricing for:', ...lines, '', 'Name:', 'Delivery location:'].join('\n');
+                location.href = 'mailto:caveinnov@gmail.com?subject=' + encodeURIComponent('Cavesol Store quotation request') + '&body=' + encodeURIComponent(body);
+            });
+            renderProducts();
+            renderCart();
+        </script>
+    </body>
+</html>
